@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Arvin 👋
 
-<!--
-**ArvinGammad/ArvinGammad** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Full Stack Developer with experience in PHP, JavaScript, and React.
+I love building responsive websites and web apps from the ground up.
 
-Here are some ideas to get you started:
+## 🔧 Technologies
+- React, Next.js (basic)
+- PHP, Laravel
+- Node.js, REST APIs
+- HTML, CSS, JavaScript
+- Git & GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌐 Portfolio
+[My Canva Portfolio](https://arvingammad-portfolio.my.canva.site/)
+
+## 📫 Contact
+📧 arvin.gammad17@gmail.com
